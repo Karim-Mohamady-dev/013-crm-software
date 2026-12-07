@@ -1,1 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630"><rect width="1200" height="630" fill="#0F766E"/><text x="80" y="330" font-family="sans-serif" font-size="72" font-weight="700" fill="#ffffff">Dealdesk</text><text x="80" y="400" font-family="sans-serif" font-size="32" fill="#ffffff" opacity="0.85">Every lead followed up</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#f4f5f0"/>
+  <rect x="80" y="86" width="18" height="18" rx="5" fill="#d8f56b"/>
+  <text x="110" y="103" font-family="Helvetica,Arial,sans-serif" font-size="26" font-weight="700" fill="#101613">dealdesk</text>
+  <text x="80" y="240" font-family="Helvetica,Arial,sans-serif" font-size="64" font-weight="700" fill="#101613">Your pipeline, finally</text>
+  <text x="80" y="312" font-family="Helvetica,Arial,sans-serif" font-size="64" font-weight="700" fill="#101613">telling the</text>
+  <rect x="80" y="336" width="330" height="76" rx="8" fill="#d8f56b"/>
+  <text x="96" y="394" font-family="Helvetica,Arial,sans-serif" font-size="64" font-weight="700" fill="#101613">truth</text>
+  <text x="80" y="470" font-family="Helvetica,Arial,sans-serif" font-size="24" fill="#5c6a60">Leads, stages and follow-ups on one board.</text>
+  <g>
+    <rect x="700" y="200" width="420" height="44" rx="8" fill="#ffffff" stroke="#dde1d5"/>
+    <rect x="716" y="214" width="120" height="16" rx="8" fill="#101613" opacity="0.12"/>
+    <rect x="700" y="256" width="420" height="44" rx="8" fill="#ffffff" stroke="#dde1d5"/>
+    <rect x="716" y="270" width="90" height="16" rx="8" fill="#101613" opacity="0.12"/>
+    <rect x="1000" y="268" width="100" height="20" rx="10" fill="#d8f56b"/>
+    <rect x="700" y="312" width="420" height="44" rx="8" fill="#ffffff" stroke="#dde1d5"/>
+    <rect x="716" y="326" width="140" height="16" rx="8" fill="#101613" opacity="0.12"/>
+  </g>
+</svg>
